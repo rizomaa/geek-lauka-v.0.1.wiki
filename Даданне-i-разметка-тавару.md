@@ -50,7 +50,7 @@
                         <a href="product-22.html">{Назва}</a>
                     </h3>
                 </div>                
-                <div class="img-prod-container diy-icon">
+                <div class="img-prod-container">
                     <a href="product-{Нумар тавару}.html">
                         <img class="img-responsive" src="images/products/{Шлях да preview}" alt="">
                     </a>
@@ -59,6 +59,7 @@
 
             </div>
 ```
+Для дадання маркера DIY на трэба да классу img-prod-container дадаць класс diy-icon.
 
 ## <a name="json"></a> Items.json - апісанне значкоў і зніжак на старонцы тавару
 На старонцы тавару значкі і зніжкі ўсталёўваюцца аўтаматычна з json файла items.json.
